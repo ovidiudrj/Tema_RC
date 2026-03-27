@@ -1,0 +1,14 @@
+D:\VS Projects\TEMA1_RC\bin\Debug\net8.0\TEMA1_RC.exe
+D:\VS Projects\TEMA1_RC\bin\Debug\net8.0\TEMA1_RC.deps.json
+D:\VS Projects\TEMA1_RC\bin\Debug\net8.0\TEMA1_RC.runtimeconfig.json
+D:\VS Projects\TEMA1_RC\bin\Debug\net8.0\TEMA1_RC.dll
+D:\VS Projects\TEMA1_RC\bin\Debug\net8.0\TEMA1_RC.pdb
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.AssemblyInfoInputs.cache
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.AssemblyInfo.cs
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.csproj.CoreCompileInputs.cache
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.dll
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\refint\TEMA1_RC.dll
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.pdb
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\TEMA1_RC.genruntimeconfig.cache
+D:\VS Projects\TEMA1_RC\obj\Debug\net8.0\ref\TEMA1_RC.dll

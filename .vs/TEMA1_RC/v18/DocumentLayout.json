@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|c:\\users\\darja\\onedrive\\desktop\\tema1_rc\\crcalg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|solutionrelative:crcalg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|c:\\users\\darja\\onedrive\\desktop\\tema1_rc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|c:\\users\\darja\\onedrive\\desktop\\tema1_rc\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|solutionrelative:node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|c:\\users\\darja\\onedrive\\desktop\\tema1_rc\\frame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FBA0900-54B8-4E46-A30C-C4018E9372D3}|TEMA1_RC.csproj|solutionrelative:frame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:40:11.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CRCAlg.cs",
+              "DocumentMoniker": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\CRCAlg.cs",
+              "RelativeDocumentMoniker": "CRCAlg.cs",
+              "ToolTip": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\CRCAlg.cs",
+              "RelativeToolTip": "CRCAlg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:40:11.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\Node.cs",
+              "RelativeDocumentMoniker": "Node.cs",
+              "ToolTip": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\Node.cs",
+              "RelativeToolTip": "Node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:40:11.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frame.cs",
+              "DocumentMoniker": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\Frame.cs",
+              "RelativeDocumentMoniker": "Frame.cs",
+              "ToolTip": "C:\\Users\\darja\\OneDrive\\Desktop\\TEMA1_RC\\Frame.cs",
+              "RelativeToolTip": "Frame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:40:11.631Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
